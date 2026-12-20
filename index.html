@@ -3,28 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Fhone</title>
+<title>fhone</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Fhone">
+<meta name="apple-mobile-web-app-title" content="fhone">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#000000">
-<meta name="description" content="Fhone: a phone in your browser. Home screen, apps, calls, WhatsApp, Stocks, camera and more.">
+<meta name="description" content="fhone: a phone in your browser. Home screen, apps, calls, WhatsApp, Stocks, camera and more.">
 <link rel="canonical" href="https://easylandx.github.io/fhone/">
 <link rel="manifest" href="/fhone/manifest.webmanifest">
 <link rel="icon" href="/fhone/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/fhone/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="/fhone/icons/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Fhone">
-<meta property="og:title" content="Fhone: a phone in your browser">
+<meta property="og:site_name" content="fhone">
+<meta property="og:title" content="fhone: a phone in your browser">
 <meta property="og:description" content="Home screen, apps, calls, WhatsApp, Stocks, camera and more. Add it to your home screen.">
 <meta property="og:url" content="https://easylandx.github.io/fhone/">
 <meta property="og:image" content="https://easylandx.github.io/fhone/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Fhone: a phone in your browser">
+<meta name="twitter:title" content="fhone: a phone in your browser">
 <meta name="twitter:description" content="Home screen, apps, calls, WhatsApp, Stocks, camera and more.">
 <meta name="twitter:image" content="https://easylandx.github.io/fhone/og.png">
 <style>
@@ -841,8 +841,8 @@ function fhPanel(b){b.style.background='#f2f2f7';
  const sw=(k,l)=>`<div class="row" style="padding:10px 16px;cursor:default"><span style="flex:1">${l}</span><div class="sw ${CFG[k]?'on':''}" data-sw="${k}"></div></div>`;
  const rg=(k,l,a,z,s)=>`<div class="row" style="padding:10px 16px;cursor:default"><span style="width:118px;font-size:15px">${l}</span><input type="range" data-rg="${k}" min="${a}" max="${z}" step="${s}" value="${CFG[k]}" style="flex:1"><span id="v_${k}" style="width:36px;text-align:right;color:#8e8e93">${CFG[k]}</span></div>`;
  const card=(t,h)=>`<div style="color:#6d6d72;font-size:13px;padding:0 32px 6px;text-transform:uppercase">${t}</div><div style="background:#fff;border-radius:12px;margin:0 16px 22px;overflow:hidden">${h}</div>`;
- b.innerHTML=`<div class="navbar" style="min-height:60px"><span id="bk" style="cursor:pointer;color:#007aff;display:flex;gap:6px;align-items:center">${svgI.back} Settings</span></div><div class="big">Fhone</div><div style="flex:1;overflow:auto">`+
- `<div id="hlp" style="margin:0 16px 22px;background:#fff;border-radius:12px;padding:10px 16px;display:flex;gap:12px;align-items:center;cursor:pointer">${ico('#0a84ff','<span style="color:#fff;font-weight:700;font-size:18px">?</span>')}<span style="flex:1;font-size:17px">How Fhone works</span>${svgI.chev}</div>`+
+ b.innerHTML=`<div class="navbar" style="min-height:60px"><span id="bk" style="cursor:pointer;color:#007aff;display:flex;gap:6px;align-items:center">${svgI.back} Settings</span></div><div class="big">fhone</div><div style="flex:1;overflow:auto">`+
+ `<div id="hlp" style="margin:0 16px 22px;background:#fff;border-radius:12px;padding:10px 16px;display:flex;gap:12px;align-items:center;cursor:pointer">${ico('#0a84ff','<span style="color:#fff;font-weight:700;font-size:18px">?</span>')}<span style="flex:1;font-size:17px">How fhone works</span>${svgI.chev}</div>`+
  card('Display',`<div style="padding:12px 16px;display:flex;gap:8px">${['auto','phone','mockup'].map(m=>`<button class="pill" data-mode="${m}" style="flex:1;text-transform:capitalize;background:${CFG.mode===m?'#007aff':'#eee'};color:${CFG.mode===m?'#fff':'#000'}">${m}</button>`).join('')}</div>`+sw('sbfade','Fade behind status bar')+sw('fill','Fill bottom edge (try if a black bar shows)')+`<div style="padding:4px 16px 12px;font-size:13px;color:#6d6d72;line-height:1.35">Auto: full screen on a phone, framed mockup on a computer. Phone mode hides the fake status bar and island so the real ones show. Double-tap the island area to lock.</div>`)+
  card('Life simulation',sw('auto','Random calls & messages')+rg('every','Every (min)',1,10,1)+rg('mix','% messages',0,100,10))+
  card('Calls',rg('ring','Ringtone volume',0,1,.1)+sw('voice','Voice answers')+rg('rate','Voice speed',.6,1.6,.1)+rg('pitch','Voice pitch',.5,1.8,.1)+rg('ans','Answers after (s)',2,15,1)+sw('vib','Vibration'))+
@@ -864,7 +864,7 @@ function fhPanel(b){b.style.background='#f2f2f7';
  q('#tig').onclick=()=>setTimeout(()=>igFake(),5000);
  [['n','news'],['r','receipt'],['w','work']].forEach(([k,v])=>q('#tg'+k).onclick=()=>setTimeout(()=>gmFake(v),5000));
  q('#tr').onclick=()=>{localStorage.removeItem('fhone:fhch');localStorage.removeItem('fhone:fhrec');localStorage.removeItem('fhone:fhnt');localStorage.removeItem('fhone:fhig');localStorage.removeItem('fhone:fhgm');localStorage.removeItem('fhone:sms');location.reload()}}
-const _set=APPS.settings;APPS.settings=(b)=>{_set(b);const sc=b.querySelector('[style*="overflow:auto"]');if(sc){sc.insertAdjacentHTML('afterbegin',`<div id="fhrow" style="margin:0 16px 22px;background:#fff;border-radius:12px;padding:10px 16px;display:flex;gap:12px;align-items:center;cursor:pointer">${ico('#34c759','<svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="'+PH+'"/></svg>')}<span style="flex:1;font-size:17px">Fhone Simulator</span>${svgI.chev}</div>`);sc.querySelector('#fhrow').onclick=()=>fhPanel(b)}};
+const _set=APPS.settings;APPS.settings=(b)=>{_set(b);const sc=b.querySelector('[style*="overflow:auto"]');if(sc){sc.insertAdjacentHTML('afterbegin',`<div id="fhrow" style="margin:0 16px 22px;background:#fff;border-radius:12px;padding:10px 16px;display:flex;gap:12px;align-items:center;cursor:pointer">${ico('#34c759','<svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="'+PH+'"/></svg>')}<span style="flex:1;font-size:17px">fhone Simulator</span>${svgI.chev}</div>`);sc.querySelector('#fhrow').onclick=()=>fhPanel(b)}};
 
 /* ---------- Help app ---------- */
 APPS.help=(b,id,back)=>{
@@ -873,7 +873,7 @@ APPS.help=(b,id,back)=>{
  const card=(t,items)=>hd(t)+`<div style="background:#fff;border-radius:12px;margin:0 16px 22px;overflow:hidden">${items.map(([h,x])=>`<div style="padding:12px 16px;border-bottom:.5px solid #e5e5ea"><div style="font-size:16px;font-weight:600;margin-bottom:3px">${h}</div><div style="font-size:15px;line-height:1.4;color:#3c3c43">${x}</div></div>`).join('')}</div>`;
  b.innerHTML=(typeof back==='function'?`<div class="navbar" style="min-height:60px"><span id="hbk" style="cursor:pointer;color:#007aff;display:flex;gap:6px;align-items:center">${svgI.back} Back</span></div>`:'<div style="height:56px;flex:none"></div>')+
  `<div class="big">Help</div><div style="flex:1;overflow:auto;padding-bottom:40px">`+
- `<div style="background:#fff;border-radius:12px;margin:0 16px 22px;padding:14px 16px;font-size:15px;line-height:1.45;color:#3c3c43"><b style="color:#000">Fhone</b> is a simulated iPhone that lives in your browser. It acts out a normal day on a phone: calls ring, WhatsApp messages arrive, people answer you. Everything is fake and stays on this device. Nothing is sent anywhere, and no real calls or messages are made.</div>`+
+ `<div style="background:#fff;border-radius:12px;margin:0 16px 22px;padding:14px 16px;font-size:15px;line-height:1.45;color:#3c3c43"><b style="color:#000">fhone</b> is a simulated iPhone that lives in your browser. It acts out a normal day on a phone: calls ring, WhatsApp messages arrive, people answer you. Everything is fake and stays on this device. Nothing is sent anywhere, and no real calls or messages are made.</div>`+
  card('Getting around',[
   ['Unlock','Swipe up on the lock screen. On a computer you can also press Enter or the up arrow.'],
   ['Open and close apps','Tap an icon to open it. Swipe up from the bottom bar, or click it, to go back home. On a computer, Esc also goes home.'],
@@ -883,8 +883,8 @@ APPS.help=(b,id,back)=>{
   ['Dock and badges','The bottom dock holds Phone, Safari, Clock and Camera. Red badges on icons count unread messages and missed calls.']])+
  card('Display modes',[
   ['Auto','On a phone it fills the whole screen and the real clock, battery and island show. On a computer you see a framed iPhone.'],
-  ['Phone / Mockup','Force either one in Settings → Fhone Simulator → Display. Mockup is handy for screen recordings and demos.'],
-  ['Black bar at the bottom','Some iPhones give web apps a screen a bit shorter than the display. Fhone fits that area so nothing is cut off. You can try “Fill bottom edge” in Display to paint further down. Turn it off again if the dock gets cut.']])+
+  ['Phone / Mockup','Force either one in Settings → fhone Simulator → Display. Mockup is handy for screen recordings and demos.'],
+  ['Black bar at the bottom','Some iPhones give web apps a screen a bit shorter than the display. fhone fits that area so nothing is cut off. You can try “Fill bottom edge” in Display to paint further down. Turn it off again if the dock gets cut.']])+
  card('Making a call',[
   ['Dial','Open Phone, then Keypad (type a number) or Contacts (tap a name). Press the green button.'],
   ['What you hear','A dial tone, then the ringback tone, then someone answers with a spoken voice. The voice comes from your device’s built-in speech, so it sounds different on each device.'],
@@ -907,11 +907,11 @@ APPS.help=(b,id,back)=>{
   ['Keyboard','On a computer: C fires a call, M a WhatsApp message and S an SMS, using the delay from the panel. Press a number first (1 for the first contact, 2 for the second…) to pick who it is from.'],
   ['Links','Open the page with #call=mom, #msg=alex&text=hello or #sms=laura at the end. Add &in=30 for seconds or &in=10m for minutes. Use random instead of a name for anyone. Bookmark these or use them in iPhone Shortcuts.']])+
  card('Shake to trigger',[
-  ['Set it up','Settings → Fhone Simulator → Shake to trigger. Turn it on, then choose the action (call, WhatsApp or SMS), who it is from, and how many seconds later it arrives.'],
+  ['Set it up','Settings → fhone Simulator → Shake to trigger. Turn it on, then choose the action (call, WhatsApp or SMS), who it is from, and how many seconds later it arrives.'],
   ['Use it','Shake the phone about 3 times. The call or message arrives after your delay, so you can shake discreetly and let it ring a moment later. Raise Sensitivity if it does not react, lower it if it triggers when you walk.'],
   ['iPhone and computers','iPhone asks for motion access when you turn it on, and again after each reload of the page. A computer has no shake: use the Test button.']])+
  card('Simulating a day',[
-  ['Random mode','In Settings → Fhone Simulator, turn on “Random calls & messages”. Set how often something happens and the mix of messages versus calls.'],
+  ['Random mode','In Settings → fhone Simulator, turn on “Random calls & messages”. Set how often something happens and the mix of messages versus calls.'],
   ['Trigger now','Pick a contact, optionally type the message text, then tap WhatsApp or Incoming call. It arrives in 5 seconds, which gives you time to lock the phone or leave the app.'],
   ['Reset','“Reset chats & recents” puts everything back to the starting state.']])+
  card('Make it yours',[
@@ -1380,7 +1380,7 @@ APPS.instagram=(b)=>{
   /* profile */
   function me(c){
     const fol=1284+IGS.act.filter(a=>a.type==='follow').length;
-    c.innerHTML=`<div class="igpr"><div style="display:flex;align-items:center;gap:22px">${igAv(IGME,86)}<div class="igstats"><div><b>9</b>posts</div><div><b>${n0(fol)}</b>followers</div><div><b>312</b>following</div></div></div><div style="margin-top:12px;font-size:14px;line-height:1.4"><b>Your Name</b><br>Living in Fhone ✨<br>just vibes &amp; good light</div><div class="igpb2"><div>Edit profile</div><div>Share profile</div></div></div><div class="iggr">${IGOWN.map(s=>`<div>${igArt(s,1,46)}</div>`).join('')}</div>`;
+    c.innerHTML=`<div class="igpr"><div style="display:flex;align-items:center;gap:22px">${igAv(IGME,86)}<div class="igstats"><div><b>9</b>posts</div><div><b>${n0(fol)}</b>followers</div><div><b>312</b>following</div></div></div><div style="margin-top:12px;font-size:14px;line-height:1.4"><b>Your Name</b><br>Living in fhone ✨<br>just vibes &amp; good light</div><div class="igpb2"><div>Edit profile</div><div>Share profile</div></div></div><div class="iggr">${IGOWN.map(s=>`<div>${igArt(s,1,46)}</div>`).join('')}</div>`;
   }
 
   /* direct messages */
