@@ -1,4 +1,4 @@
-/* Fhone service worker. Lives at /fhone/sw.js, so it can only control /fhone/*.
+/* fhone service worker. Lives at /fhone/sw.js, so it can only control /fhone/*.
    It never touches the root site (easylandx.github.io) or other apps such as /zenit/ or /bugle/. */
 const CACHE = 'fhone-v1';
 const SCOPE = '/fhone/';
