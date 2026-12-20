@@ -1,7 +1,7 @@
 {
   "id": "/fhone/",
-  "name": "Fhone",
-  "short_name": "Fhone",
+  "name": "fhone",
+  "short_name": "fhone",
   "description": "A phone in your browser: home screen, apps, calls, WhatsApp, Stocks and more.",
   "start_url": "/fhone/?source=pwa",
   "scope": "/fhone/",
