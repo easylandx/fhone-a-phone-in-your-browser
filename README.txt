@@ -1,4 +1,4 @@
-FHONE: deploy to https://easylandx.github.io/fhone/
+fhone: deploy to https://easylandx.github.io/fhone/
 
 1. In the easylandx.github.io repository, drop this whole "fhone" folder at the repo root,
    so index.html ends up at /fhone/index.html. Commit and push.
